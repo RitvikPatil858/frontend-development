@@ -1,0 +1,41 @@
+
+.mat{
+    margin-top: 0px ;
+    background-color: rgba(75, 77, 78, 0.88);
+    color: rgb(205, 198, 198);
+    margin: 0px;
+    
+}
+.bin{
+    background-color: rgb(72, 73, 73);
+    color: rgb(193, 178, 179);
+    margin: 0px;
+    box-shadow: 20px 20px 20px;
+}
+.RIN{
+    border-radius: 10px;
+    background-color: rgba(51, 52, 53, 0.807);
+    color: rgb(204, 184, 184);
+}
+.rim{
+    border-radius: 10px;
+    background-color: rgb(48, 50, 48);
+    color: rgb(175, 164, 164);
+}
+.min{
+    box-shadow: 20px 20px 20px;
+}
+.rox{
+    border-radius: 10px;
+    background-color: rgb(42, 42, 42);
+    color: rgb(173, 159, 160);
+
+}
+.nox{
+    border-radius: 10px;
+    background-color: rgb(43, 44, 44);
+    color: rgb(174, 159, 159);
+}
+.fix{
+    border-radius: 20px;
+}
